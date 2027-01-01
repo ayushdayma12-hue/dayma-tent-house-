@@ -27,14 +27,21 @@ export default async function handler(req, res) {
 
     const files = await response.json();
 
-    return res.status(200).json({
-      files: files
-        .filter(file => file.fileType === "image")
-        .map(file => ({
-          fileId: file.fileId,
-          url: file.url
-        }))
-    });
+    const media = files
+      .filter(file =>
+        file.fileType === "image" ||
+        (file.mime && file.mime.startsWith("video/"))
+      )
+      .map(file => ({
+        fileId: file.fileId,
+        url: file.url,
+        type: file.mime && file.mime.startsWith("video/")
+          ? "video"
+          : "image"
+      }));
+
+    return res.status(200).json({ files: media });
+
   } catch (error) {
     return res.status(500).json({ error: "Gallery load failed" });
   }
