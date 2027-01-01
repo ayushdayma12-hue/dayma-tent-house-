@@ -6,352 +6,338 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#57243f">
 <title>Dayma Tent House | Weddings & Celebrations</title>
-<meta name="description" content="Dayma Tent House, Shivpur - Wedding tents, decoration, lighting and event arrangements.">
+<meta name="description" content="Dayma Tent House, Shivpur, Madhya Pradesh. Wedding tents, decoration, lighting and event arrangements.">
 
 <style>
 :root{
---maroon:#57243f;--deep:#351629;--cream:#f7f1ef;
---pink:#e7d5d9;--gold:#c6a66b;--ink:#2c2026;--muted:#75666d
+  --maroon:#57243f;--deep:#351629;--cream:#f7f1ef;
+  --pink:#e7d5d9;--gold:#c6a66b;--ink:#2c2026;--muted:#75666d;
+  --white:#fff;--shadow:0 12px 35px rgba(53,22,41,.12)
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
-a{text-decoration:none;color:inherit}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:#fff;color:var(--ink);font-family:Arial,sans-serif;line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
 button,input,select,textarea{font:inherit}
 button{cursor:pointer}
-.wrap{width:92%;max-width:1160px;margin:auto}
-section{padding:60px 0}
-.heading{text-align:center;color:var(--maroon);font: bold 34px Georgia,serif;margin-bottom:8px}
-.sub{text-align:center;color:var(--muted);margin:0 auto 30px;max-width:700px}
-.btn{display:inline-block;border:0;border-radius:28px;background:var(--maroon);color:white;padding:12px 21px;font-weight:bold}
-.btn:hover{background:var(--deep)}
-.btn.gold{background:var(--gold);color:var(--deep)}
-.btn.white{background:white;color:var(--maroon)}
-header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 3px 15px #0001}
-.nav{min-height:80px;padding:10px 4%;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--maroon);font:bold 24px Georgia,serif;white-space:nowrap}
-.mark{width:45px;height:45px;border:2px solid var(--maroon);border-radius:50%;display:grid;place-items:center;font-size:25px}
-.links{display:flex;gap:15px;font-size:13px;font-weight:bold}
-.links a:hover{color:var(--gold)}
-.admin{background:white;border:1px solid var(--maroon);color:var(--maroon);padding:9px 13px;border-radius:22px;font-weight:bold}
-.hero{min-height:510px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#23101ddd,#23101d55),url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=85') center/cover}
-.hero-copy{padding:70px 0;max-width:700px}
-.hero h1{font:bold clamp(38px,6vw,64px)/1.12 Georgia,serif;margin-bottom:18px}
-.hero p{font-size:18px;margin-bottom:25px}
-.about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
-.about-grid img{width:100%;height:330px;object-fit:cover;border-radius:12px}
-.about-copy h2{font:bold 34px Georgia,serif;color:var(--maroon);margin-bottom:12px}
-.about-copy p{color:var(--muted);margin-bottom:12px}
-.features{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-.feature{background:var(--cream);padding:12px;border-radius:8px;color:var(--maroon);font-weight:bold}
-.soft,.services,.payment{background:var(--cream)}
-.service-grid,.thought-grid,.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.service-card,.thought-card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 5px 18px #0001}
-.service-card img,.thought-card img{height:190px;width:100%;object-fit:cover}
-.service-card div,.thought-card div{padding:18px}
-.service-card h3,.thought-card h3{color:var(--maroon)}
-.service-card p,.thought-card p{font-size:14px;color:var(--muted)}
-.note{max-width:850px;margin:auto;padding:30px;background:white;border-radius:14px;text-align:center;line-height:1.9}
-.gallery-empty{padding:45px 20px;border:2px dashed var(--gold);border-radius:12px;background:white;text-align:center;color:var(--muted)}
-.offer{background:linear-gradient(120deg,var(--maroon),var(--deep));color:white;text-align:center;padding:35px 20px;border-radius:13px}
-.offer h2{font:bold 30px Georgia,serif;color:var(--gold);margin-bottom:8px}
-.offer p{margin-bottom:18px}
-.paybox{max-width:620px;margin:auto;background:white;padding:25px;border-radius:14px;text-align:center}
-.rupee{width:65px;height:65px;border-radius:50%;display:grid;place-items:center;background:var(--maroon);color:white;font-size:30px;margin:0 auto 12px}
-.paypanel{display:none;text-align:left;border-top:1px solid #eee;margin-top:18px;padding-top:15px}
-.paypanel.show{display:block}
-.field{margin:12px 0}
-.field label{display:block;font-weight:bold;margin-bottom:5px}
-.field input,.field select,.field textarea{width:100%;border:1px solid #ddd;border-radius:8px;padding:12px;font:inherit}
-.field textarea{min-height:90px}
-.apps{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
-.apps button{padding:11px;border:1px solid var(--pink);border-radius:8px;background:var(--cream);color:var(--maroon);font-weight:bold}
-#qrArea{display:none;text-align:center;margin-top:15px}
-#qrArea img{width:200px;height:200px;margin:10px auto}
-.note-small{font-size:12px;color:var(--muted);margin-top:10px}
-.contact-card{background:var(--cream);padding:22px;border-radius:12px;align-self:stretch}
-.contact-card h3{color:var(--maroon);margin-bottom:12px}
-.contact-line{margin:10px 0;overflow-wrap:anywhere}
-.socials{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.socials a{background:var(--maroon);color:white;padding:8px 13px;border-radius:20px;font-size:13px}
-.review{background:white;padding:20px;border-radius:12px;border-left:4px solid var(--gold)}
-footer{background:var(--deep);color:white;text-align:center;padding:28px}
-footer a{color:var(--gold)}
-.float-enquiry{position:fixed;right:16px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;border:2px solid white;background:var(--gold);color:var(--deep);font-size:25px;display:grid;place-items:center;box-shadow:0 4px 16px #0004}
-.modal{display:none;position:fixed;inset:0;z-index:100;background:#160b14cc;align-items:center;justify-content:center;padding:15px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.2}
+h2{font-size:clamp(28px,4vw,42px);color:var(--maroon);margin:0 0 15px}
+p{color:var(--muted)}
+section{padding:76px 6%}
+.container{max-width:1180px;margin:auto}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+.section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 23px;border:1px solid var(--gold);border-radius:4px;background:var(--maroon);color:#fff;font-weight:700;transition:.25s}
+.btn:hover{background:var(--deep);transform:translateY(-2px)}
+.btn.light{background:transparent;color:var(--maroon)}
+.btn.light:hover{background:var(--maroon);color:#fff}
+header{height:78px;position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 3px 18px #35162912}
+.nav{height:100%;max-width:1280px;margin:auto;padding:0 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--maroon);font-family:Georgia,serif;font-size:21px;font-weight:bold;letter-spacing:1px}
+.brand-mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:27px}
+nav{display:flex;align-items:center;gap:23px;font-size:13px;font-weight:bold;color:var(--ink)}
+nav a:hover{color:var(--gold)}
+.admin-nav{border:1px solid var(--gold);background:white;color:var(--maroon);padding:9px 13px;border-radius:3px}
+.menu-btn{display:none;border:0;background:none;color:var(--maroon);font-size:26px}
+.hero{min-height:590px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(35,15,28,.78),rgba(35,15,28,.25)),url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=85") center/cover}
+.hero-content{max-width:1180px;width:100%;margin:auto;padding:80px 6%}
+.hero h1{font-size:clamp(43px,8vw,82px);max-width:800px;margin:12px 0;color:white;letter-spacing:2px}
+.hero p{color:#fff;font-size:18px;max-width:570px}
+.hero .eyebrow{color:#f0d49b}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:27px}
+.hero .btn.light{color:white;border-color:white}
+.about-grid,.thought-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-img{width:100%;height:430px;object-fit:cover;border-radius:3px;box-shadow:var(--shadow)}
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:25px}
+.feature{background:var(--cream);padding:15px;border-left:3px solid var(--gold);font-weight:bold;color:var(--maroon)}
+.soft{background:var(--cream)}
+.note{background:#fff;padding:32px;border-left:4px solid var(--gold);box-shadow:var(--shadow);font-family:Georgia,serif;font-size:21px;color:var(--maroon)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;box-shadow:var(--shadow);overflow:hidden;border-radius:4px}
+.card img{width:100%;height:225px;object-fit:cover}
+.card-body{padding:21px}
+.card h3{color:var(--maroon);font-size:22px;margin:0 0 8px}
+.card p{margin:0}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.work-item{background:var(--cream);padding:25px;text-align:center;border-bottom:3px solid var(--gold)}
+.work-item strong{display:block;font-family:Georgia,serif;color:var(--maroon);font-size:21px;margin-bottom:7px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery-grid img{width:100%;height:240px;object-fit:cover;border-radius:4px}
+.empty-gallery{padding:35px;border:1px dashed #c6a66b;text-align:center;color:var(--muted);grid-column:1/-1}
+.offer{background:linear-gradient(120deg,var(--deep),var(--maroon));color:white;text-align:center;padding:48px 20px;border-radius:5px}
+.offer h2{color:white}
+.offer p{color:#f4e9ed}
+.payment-box{max-width:650px;margin:auto;background:white;padding:28px;box-shadow:var(--shadow);border-radius:5px}
+.field{margin:13px 0}
+.field label{display:block;font-weight:bold;font-size:13px;color:var(--maroon);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #d9cbd1;border-radius:3px;background:#fff;outline:none}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}
+.pay-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.pay-buttons a{flex:1;min-width:110px;text-align:center;background:var(--maroon);color:white;padding:12px;border-radius:3px;font-weight:bold}
+.qr{width:180px;height:180px;margin:20px auto 5px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.contact-card{padding:25px;background:var(--cream);border-left:3px solid var(--gold)}
+.contact-card p{margin:8px 0}
+.contact-card a{color:var(--maroon);font-weight:bold}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.socials a{padding:9px 13px;background:var(--maroon);color:white;border-radius:3px;font-size:13px}
+.mini-reviews{text-align:center;padding:35px 15px;background:var(--cream)}
+.stars{color:#c49a42;letter-spacing:4px;font-size:22px}
+footer{background:var(--deep);color:#fff;text-align:center;padding:24px 12px}
+footer p{color:#eadde3;margin:5px}
+.float-enquiry{position:fixed;right:19px;bottom:20px;width:56px;height:56px;border-radius:50%;border:0;background:var(--gold);color:var(--deep);font-size:25px;box-shadow:var(--shadow);z-index:60}
+.modal{display:none;position:fixed;inset:0;background:#160b12b8;z-index:100;align-items:center;justify-content:center;padding:16px}
 .modal.show{display:flex}
-.modalbox{position:relative;background:var(--cream);padding:25px;border-radius:16px;width:100%;max-width:500px;max-height:90vh;overflow:auto}
-.close{position:absolute;right:13px;top:8px;border:0;background:none;font-size:27px;color:var(--maroon)}
-.admin-panel{display:none;margin-top:22px;border:2px dashed var(--gold);padding:20px;border-radius:12px}
+.modal-box{background:white;width:min(520px,100%);max-height:90vh;overflow:auto;padding:26px;border-radius:5px;position:relative}
+.modal-box h2{font-size:27px}
+.close{position:absolute;right:15px;top:10px;border:0;background:none;font-size:28px;color:var(--maroon)}
+.admin-panel{display:none;margin-top:18px;padding:16px;background:var(--cream)}
 .admin-panel.show{display:block}
-.admin-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
-.admin-gallery img,.admin-gallery video{width:100%;height:110px;object-fit:cover}
-.sound-btn{position:fixed;right:12px;bottom:85px;z-index:30;border:0;border-radius:25px;padding:9px 13px;background:var(--gold);color:var(--deep);font-weight:bold}
-@media(max-width:850px){.links{display:none}.service-grid,.thought-grid,.review-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:650px){
-.nav{min-height:70px;padding:8px 3%}.brand{font-size:18px;gap:7px}.mark{width:37px;height:37px;font-size:20px}.admin{font-size:11px;padding:8px 10px}
-section{padding:45px 0}.hero{min-height:440px}.hero-copy{padding:50px 0}
-.about-grid,.contact-grid{grid-template-columns:1fr}.about-grid img{height:250px}
-.service-grid,.thought-grid,.review-grid{grid-template-columns:1fr}
-.admin-gallery{grid-template-columns:1fr 1fr}
+.status{font-size:13px;margin-top:10px;color:var(--maroon)}
+.admin-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px}
+.admin-gallery img{height:100px;width:100%;object-fit:cover}
+@media(max-width:900px){
+ nav{gap:12px;font-size:12px}
+ .brand{font-size:17px}
+}
+@media(max-width:720px){
+ header{height:68px}.menu-btn{display:block}
+ nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:18px 6%;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}
+ nav.open{display:flex}
+ nav a{padding:7px}
+ .hero{min-height:530px}
+ section{padding:58px 5%}
+ .about-grid,.thought-grid,.contact-grid{grid-template-columns:1fr;gap:25px}
+ .about-img{height:300px}
+ .cards,.work-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:repeat(2,1fr)}
+ .gallery-grid img{height:160px}
+ .feature-grid{grid-template-columns:1fr 1fr}
 }
 </style>
 </head>
-<body>
 
+<body>
 <header>
-<nav class="nav">
-<a class="brand" href="#home"><span class="mark">✿</span><span>DAYMA TENT HOUSE</span></a>
-<div class="links">
-<a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#offers">Offers</a><a href="#payment">Payment</a><a href="#contact">Contact</a>
-</div>
-<button class="admin" onclick="adminLogin()">Admin Login</button>
-</nav>
+ <div class="nav">
+  <a class="brand" href="#home"><span class="brand-mark">✿</span><span>DAYMA TENT HOUSE</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="mainNav">
+   <a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#services">SERVICES</a>
+   <a href="#gallery">GALLERY</a><a href="#offers">OFFERS</a><a href="#payment">PAYMENT</a><a href="#contact">CONTACT</a>
+   <button class="admin-nav" onclick="openAdmin()">Admin Login</button>
+  </nav>
+ </div>
 </header>
 
 <main>
 <section class="hero" id="home">
-<div class="wrap hero-copy">
-<p style="color:var(--gold);letter-spacing:4px">WEDDINGS & CELEBRATIONS</p>
-<h1>DAYMA TENT HOUSE</h1>
-<p>Make Your Special Day Truly Unforgettable. Beautiful wedding tents, stunning decorations and memorable celebrations.</p>
-<a class="btn gold" href="#services">Explore Services</a>
-</div>
+ <div class="hero-content">
+  <div class="eyebrow">Making Your Moments Beautiful</div>
+  <h1>DAYMA TENT HOUSE</h1>
+  <p>Beautiful decorations, elegant tents and memorable celebrations. We make your special occasions truly unforgettable.</p>
+  <div class="hero-actions">
+   <button class="btn" onclick="openEnquiry()">Send Me Enquiry</button>
+   <a class="btn light" href="#gallery">Explore Gallery</a>
+  </div>
+ </div>
 </section>
 
 <section id="about">
-<div class="wrap about-grid">
-<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85" alt="Wedding decoration">
-<div class="about-copy">
-<h2>Welcome to Dayma Tent House</h2>
-<p>We make your special moments beautiful and memorable. From wedding functions to family celebrations, we provide event decoration and tent arrangements.</p>
-<p>Our goal is to make every celebration elegant, comfortable and unforgettable.</p>
-<div class="features">
-<div class="feature">✦ Wedding Decoration</div>
-<div class="feature">✦ Beautiful Lighting</div>
-<div class="feature">✦ Tent Arrangements</div>
-<div class="feature">✦ Event Management</div>
-</div>
-</div>
-</div>
+ <div class="container about-grid">
+  <img class="about-img" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85" alt="Beautiful wedding decoration" loading="lazy">
+  <div>
+   <div class="eyebrow">Welcome to Dayma Tent House</div>
+   <h2>About Us</h2>
+   <p>At Dayma Tent House, we believe every celebration deserves a beautiful setting. From weddings to family functions, we bring your ideas to life with thoughtful arrangements and attractive decoration.</p>
+   <p>Our aim is to make your special day memorable with care, creativity and dependable service.</p>
+   <div class="feature-grid">
+    <div class="feature">Beautiful Decoration</div><div class="feature">Wedding Arrangements</div>
+    <div class="feature">Lighting Setup</div><div class="feature">Event Support</div>
+   </div>
+  </div>
+ </div>
 </section>
 
 <section class="soft" id="thoughts">
-<div class="wrap">
-<h2 class="heading">Our Thoughts ❤️</h2>
-<p class="sub">Pyaar, khushi aur zindagi bhar ki yaadein.</p>
-<div class="note">
-<h2 style="color:var(--maroon)">Ek Pyaara Sa Wedding Note</h2>
-<p>"Shaadi sirf do logon ka milan nahi, balki do parivaron ke sapno aur khushiyon ka khoobsurat utsav hai."</p>
-<p>Har sajawat mein ek ehsaas, har roshni mein ek muskaan aur har pal mein ek yaad chhupi hoti hai.</p>
-</div>
-</div>
+ <div class="container thought-grid">
+  <div><div class="eyebrow">A Little Thought</div><h2>Our Thoughts</h2>
+   <p>Every celebration tells a story. We love being a part of the moments where families come together, smiles are shared and beautiful memories are made.</p>
+  </div>
+  <div class="note">“A beautiful celebration is not just about decorations; it is about the happiness, love and memories that stay forever.”</div>
+ </div>
 </section>
 
-<section id="wedding">
-<div class="wrap">
-<h2 class="heading">Wedding Moments</h2>
-<p class="sub">Beautiful wedding inspiration.</p>
-<div class="thought-grid">
-<article class="thought-card"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Wedding couple"><div><h3>Beautiful Moments</h3><p>Celebrations full of love and happiness.</p></div></article>
-<article class="thought-card"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=700" alt="Wedding flowers"><div><h3>Wedding Decoration</h3><p>Elegant decoration for special days.</p></div></article>
-<article class="thought-card"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=700" alt="Wedding venue"><div><h3>Special Celebrations</h3><p>Memories that stay forever.</p></div></article>
-</div>
-</div>
+<section id="moments">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Special Memories</div><h2>Wedding Moments</h2><p>Every detail adds a little more magic to your celebration.</p></div>
+  <div class="cards">
+   <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Wedding table decoration"><div class="card-body"><h3>Beautiful Celebrations</h3><p>Thoughtful arrangements for your special day.</p></div></article>
+   <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80" alt="Wedding venue"><div class="card-body"><h3>Elegant Settings</h3><p>Make every corner feel special and welcoming.</p></div></article>
+   <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1507504031003-b417219a0gamma?auto=format&fit=crop&w=900&q=80" alt="Event lights"><div class="card-body"><h3>Magical Moments</h3><p>Lights and details that complete the occasion.</p></div></article>
+  </div>
+ </div>
 </section>
 
-<section class="soft" id="ourwork">
-<div class="wrap">
-<h2 class="heading">Our Work</h2>
-<p class="sub">Thoughtful arrangements for your celebrations.</p>
-<div class="service-grid">
-<div class="service-card"><div style="padding:22px"><h3>⛺ Wedding Tents</h3><p>Beautiful tent arrangements for your special occasions.</p></div></div>
-<div class="service-card"><div style="padding:22px"><h3>🌸 Stage Decoration</h3><p>Elegant stage and floral decoration.</p></div></div>
-<div class="service-card"><div style="padding:22px"><h3>💡 Lighting</h3><p>Attractive lighting for beautiful celebrations.</p></div></div>
-</div>
-</div>
+<section class="soft" id="work">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">What We Do</div><h2>Our Work</h2><p>We focus on the details that make an event feel complete.</p></div>
+  <div class="work-grid">
+   <div class="work-item"><strong>Planning</strong><p>Arrangements designed around your event.</p></div>
+   <div class="work-item"><strong>Decoration</strong><p>Beautiful looks for memorable occasions.</p></div>
+   <div class="work-item"><strong>Execution</strong><p>Careful setup and event support.</p></div>
+  </div>
+ </div>
 </section>
 
-<section id="whyus">
-<div class="wrap">
-<h2 class="heading">Why Choose Us?</h2>
-<p class="sub">Your happiness is our priority.</p>
-<div class="service-grid">
-<div class="service-card"><div style="padding:22px"><h3>❤️ Personal Attention</h3><p>We value your ideas and requirements.</p></div></div>
-<div class="service-card"><div style="padding:22px"><h3>✨ Beautiful Work</h3><p>We focus on attractive event arrangements.</p></div></div>
-<div class="service-card"><div style="padding:22px"><h3>🤝 Friendly Service</h3><p>We are here to help plan your celebration.</p></div></div>
-</div>
-</div>
+<section id="services">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Our Services</div><h2>Make Your Event Special</h2><p>Services for weddings, parties and family celebrations.</p></div>
+  <div class="cards">
+   <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80" alt="Wedding tent"><div class="card-body"><h3>Wedding Tent</h3><p>Beautiful tent and venue arrangements.</p></div></article>
+   <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?auto=format&fit=crop&w=900&q=80" alt="Event decoration"><div class="card-body"><h3>Decoration</h3><p>Attractive decoration for your special occasions.</p></div></article>
+   <article class="card"><img loading="lazy" src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=80" alt="Event lighting"><div class="card-body"><h3>Lighting & Events</h3><p>Lighting and arrangements for a festive atmosphere.</p></div></article>
+  </div>
+ </div>
 </section>
 
-<section class="services" id="services">
-<div class="wrap">
-<h2 class="heading">Our Services</h2>
-<p class="sub">Everything you need for your special celebration.</p>
-<div class="service-grid">
-<article class="service-card"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=900" alt="Wedding tent"><div><h3>Wedding Tent</h3><p>Beautiful tent and seating arrangements.</p></div></article>
-<article class="service-card"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=900" alt="Decoration"><div><h3>Event Decoration</h3><p>Attractive stage and flower decoration.</p></div></article>
-<article class="service-card"><img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=900" alt="Lighting"><div><h3>Lighting & Events</h3><p>Beautiful lighting and event arrangements.</p></div></article>
-</div>
-</div>
+<section class="soft" id="why">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Why Choose Us</div><h2>Your Happiness Matters</h2></div>
+  <div class="work-grid">
+   <div class="work-item"><strong>Creative Ideas</strong><p>Thoughtful looks for your celebrations.</p></div>
+   <div class="work-item"><strong>Personal Attention</strong><p>We care about the details you love.</p></div>
+   <div class="work-item"><strong>Local Service</strong><p>Serving Shivpur and nearby areas.</p></div>
+  </div>
+ </div>
 </section>
 
 <section id="gallery">
-<div class="wrap">
-<h2 class="heading">Our Gallery</h2>
-<p class="sub">Your own original event photos will be added here.</p>
-<div class="gallery-empty">
-<h3>📸 Your Gallery Is Ready</h3>
-<p>Abhi gallery mein koi photo nahi hai. Aap baad mein apni original photos add kar sakte hain.</p>
-</div>
-</div>
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Our Memories</div><h2>Photo Gallery</h2><p>Explore moments and arrangements from Dayma Tent House.</p></div>
+  <div class="gallery-grid" id="galleryGrid"><div class="empty-gallery">Our gallery is waiting for your photos. New photos added by Admin will appear here.</div></div>
+ </div>
 </section>
 
-<section class="offer-section" id="offers">
-<div class="wrap">
-<div class="offer">
-<h2>Special Offers</h2>
-<p>Planning a wedding or special event? Contact us for booking details and offers.</p>
-<button class="btn white" onclick="openModal('enquiryModal')">Send Me Enquiry</button>
-</div>
-</div>
+<section id="offers">
+ <div class="container">
+  <div class="offer">
+   <div class="eyebrow">Special Offers</div>
+   <h2>Let's Make Your Celebration Beautiful</h2>
+   <p>Tell us about your event and get in touch with our team.</p>
+   <button class="btn" onclick="openEnquiry()">✉ Send Me Enquiry</button>
+  </div>
+ </div>
 </section>
 
-<section class="soft" id="booking">
-<div class="wrap">
-<h2 class="heading">Wedding Date Enquiry</h2>
-<p class="sub">Share your event date and requirements with us.</p>
-<div style="max-width:620px;margin:auto;background:white;padding:23px;border-radius:13px">
-<form onsubmit="sendBooking(event)">
-<div class="field"><label>Your Name</label><input id="bname" required placeholder="Enter your name"></div>
-<div class="field"><label>Mobile Number</label><input id="bphone" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10 digit mobile number"></div>
-<div class="field"><label>Event Date</label><input id="bdate" type="date" required></div>
-<div class="field"><label>Event Type</label><select id="btype" required><option value="">Select event</option><option>Wedding</option><option>Engagement</option><option>Birthday</option><option>Reception</option><option>Other</option></select></div>
-<div class="field"><label>Your Message</label><textarea id="bmessage" placeholder="Tell us about your event"></textarea></div>
-<button class="btn" type="submit">Send Booking Enquiry</button>
-</form>
-</div>
-</div>
-</section>
-
-<section id="reviews">
-<div class="wrap">
-<h2 class="heading">Customer Reviews</h2>
-<p class="sub">Your feedback matters to us.</p>
-<div class="review-grid">
-<div class="review">"Thank you for making our celebration special." <br>⭐⭐⭐⭐⭐</div>
-<div class="review">"Beautiful arrangements and friendly service." <br>⭐⭐⭐⭐⭐</div>
-<div class="review">"A memorable experience for our family." <br>⭐⭐⭐⭐⭐</div>
-</div>
-<p class="note-small" style="text-align:center">Sample review text – replace with genuine customer feedback.</p>
-</div>
-</section>
-
-<section class="payment" id="payment">
-<div class="wrap">
-<h2 class="heading">ONLINE PAYMENT</h2>
-<p class="sub">Pay using your preferred UPI app.</p>
-<div class="paybox">
-<div class="rupee">₹</div>
-<h3>Pay Now</h3>
-<p>Enter your payment amount below.</p>
-<button class="btn" style="margin-top:14px" onclick="document.getElementById('paypanel').classList.toggle('show')">Pay Now</button>
-<div class="paypanel" id="paypanel">
-<div class="field"><label>Enter Amount (₹)</label><input id="amount" type="number" min="1" placeholder="Enter amount"></div>
-<div class="field"><label>Select UPI ID</label><select id="upiId"><option value="6260192818-11@ybl">6260192818-11@ybl</option><option value="9893418995@ptaxis">9893418995@ptaxis</option></select></div>
-<p><b>Choose payment app</b></p>
-<div class="apps">
-<button onclick="payWith('phonepe')">PhonePe</button>
-<button onclick="payWith('gpay')">Google Pay</button>
-<button onclick="payWith('paytm')">Paytm</button>
-<button onclick="payWith('upi')">Other UPI App</button>
-</div>
-<button class="btn" style="width:100%;margin-top:13px" onclick="generateQR()">Generate QR Code</button>
-<div id="qrArea"><p><b>Scan with any UPI app</b></p><img id="qrImage" alt="UPI QR Code"><p id="qrDetails"></p></div>
-<p class="note-small">Please verify the UPI ID and amount before paying. Payments are not automatically verified by this website.</p>
-</div>
-</div>
-</div>
+<section class="soft" id="payment">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Easy & Quick</div><h2>Online Payment</h2><p>Pay using your preferred UPI app.</p></div>
+  <div class="payment-box">
+   <div class="field"><label for="amount">Enter Amount (₹)</label><input id="amount" type="number" min="1" step="1" placeholder="Enter amount"></div>
+   <div class="field"><label for="upiSelect">Select UPI ID</label>
+    <select id="upiSelect"><option value="6260192818-11@ybl">6260192818-11@ybl</option><option value="9893418995@ptaxis">9893418995@ptaxis</option></select>
+   </div>
+   <div class="pay-buttons">
+    <a href="#" onclick="payUPI('phonepe');return false">PhonePe</a>
+    <a href="#" onclick="payUPI('gpay');return false">Google Pay</a>
+    <a href="#" onclick="payUPI('paytm');return false">Paytm</a>
+    <a href="#" onclick="payUPI('upi');return false">Other UPI</a>
+   </div>
+   <p style="text-align:center;font-size:12px">UPI payment will open in your installed payment app. Please verify the receiver details before paying.</p>
+   <img class="qr" id="paymentQR" alt="UPI payment QR code" loading="lazy">
+   <p style="text-align:center;font-size:12px">Scan QR with any UPI app. Payment is not automatically verified by this website.</p>
+  </div>
+ </div>
 </section>
 
 <section id="contact">
-<div class="wrap">
-<h2 class="heading">Contact Us</h2>
-<p class="sub">Get in touch for bookings and enquiries.</p>
-<div class="contact-grid">
-<div class="contact-card">
-<h3>Dayma Tent House</h3>
-<p class="contact-line"><b>Phone:</b> <a href="tel:8719040421">87190 40421</a></p>
-<p class="contact-line"><b>Phone:</b> <a href="tel:7879287522">78792 87522</a></p>
-<p class="contact-line"><b>Address:</b> Main Market, Near Mangal Bhavan, Shivpur–Kartana Road, Shivpur, Madhya Pradesh 461223</p>
-<p class="contact-line"><b>Email:</b> <a href="mailto:ayushdayma12@gmail.com">ayushdayma12@gmail.com</a></p>
-<a class="btn" href="https://maps.app.goo.gl/a6oWA3Gjowkj4s1V8" target="_blank" rel="noopener">View Location</a>
-<div class="socials">
-<a href="https://www.instagram.com/dayma_tenthouse?jplx=MWh5Njhtd203dGVidQ==" target="_blank">Instagram</a>
-<a href="https://www.facebook.com/share/1FykqyWedb/" target="_blank">Facebook</a>
-<a href="mailto:ayushdayma12@gmail.com">Gmail</a>
-<a href="https://www.google.com/search?q=Dayma+Tent+House+Shivpur" target="_blank">Google</a>
-</div>
-</div>
-<div class="contact-card">
-<h3>Quick Contact</h3>
-<p>Have a question or planning an event?</p>
-<p style="margin:15px 0">Click below to send your enquiry directly on WhatsApp.</p>
-<a class="btn" href="https://wa.me/918719040421?text=Hello%20Dayma%20Tent%20House%2C%20I%20want%20to%20make%20an%20enquiry." target="_blank">WhatsApp Us</a>
-</div>
-</div>
-
-<div class="admin-panel" id="adminPanel">
-<h3 style="color:var(--maroon)">Admin Panel – Gallery Preview</h3>
-<p>Select photos or videos to preview in this browser.</p>
-<input type="file" id="mediaUpload" accept="image/*,video/*" multiple>
-<button class="btn" onclick="uploadMedia()">Add to Gallery</button>
-<div class="admin-gallery" id="adminGallery"></div>
-<p class="note-small">Uploads here are local browser previews only. Permanent public uploads need secure online storage and authentication.</p>
-</div>
-</div>
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Get In Touch</div><h2>Contact Us</h2><p>We would love to be a part of your celebration.</p></div>
+  <div class="contact-grid">
+   <div class="contact-card">
+    <h3>Dayma Tent House</h3>
+    <p>📞 <a href="tel:8719040421">87190 40421</a></p>
+    <p>📞 <a href="tel:7879287522">78792 87522</a></p>
+    <p>✉ <a href="mailto:ayushdayma12@gmail.com">ayushdayma12@gmail.com</a></p>
+    <p>📍 Main Market, Near Mangal Bhavan, Shivpur–Kartana Road, Shivpur, Madhya Pradesh 461223</p>
+    <div class="socials">
+     <a href="https://wa.me/918719040421" target="_blank" rel="noopener">WhatsApp</a>
+     <a href="https://www.instagram.com/dayma_tenthouse?jplx=MWh5Njhtd203dGVidQ==" target="_blank" rel="noopener">Instagram</a>
+     <a href="https://www.facebook.com/share/1FykqyWedb/" target="_blank" rel="noopener">Facebook</a>
+     <a href="https://maps.app.goo.gl/a6oWA3Gjowkj4s1V8" target="_blank" rel="noopener">Location</a>
+    </div>
+   </div>
+   <div class="contact-card">
+    <h3>Plan Your Event</h3>
+    <p>Share your event details with us. Our team will get in touch with you.</p>
+    <button class="btn" onclick="openEnquiry()">Send an Enquiry</button>
+   </div>
+  </div>
+ </div>
 </section>
+
+<div class="mini-reviews">
+ <div class="eyebrow">Your Trust Matters</div>
+ <h2 style="font-size:26px;margin:7px">Customer Reviews</h2>
+ <div class="stars">★★★★★</div>
+ <p>Thank you for choosing Dayma Tent House and being a part of our journey.</p>
+</div>
 </main>
 
-<footer>
-<p>© <span id="year"></span> Dayma Tent House. All Rights Reserved.</p>
-<p>Making Your Celebrations Beautiful & Memorable.</p>
-</footer>
+<footer><p><strong>DAYMA TENT HOUSE</strong></p><p>Weddings • Decorations • Celebrations</p><p>© <span id="year"></span> Dayma Tent House. All rights reserved.</p></footer>
 
-<button class="sound-btn" id="soundBtn" onclick="enableSound()">🔔 Welcome Tone</button>
+<button class="float-enquiry" onclick="openEnquiry()" aria-label="Send enquiry">✉</button>
 
-<button class="float-enquiry" aria-label="Open enquiry form" onclick="openModal('enquiryModal')">✉</button>
-
-<div class="modal" id="enquiryModal" onclick="outsideClose(event,'enquiryModal')">
-<div class="modalbox">
-<button class="close" onclick="closeModal('enquiryModal')">×</button>
-<h2 style="color:var(--maroon);margin-bottom:15px">Send Me Enquiry</h2>
-<form onsubmit="sendQuickEnquiry(event)">
-<div class="field"><label>Your Name</label><input id="qname" required placeholder="Enter your name"></div>
-<div class="field"><label>Phone Number</label><input id="qphone" type="tel" maxlength="10" pattern="[0-9]{10}" required placeholder="10 digit number"></div>
-<div class="field"><label>Event Type</label><select id="qtype" required><option value="">Select event</option><option>Wedding</option><option>Engagement</option><option>Birthday</option><option>Reception</option><option>Other</option></select></div>
-<div class="field"><label>Message</label><textarea id="qmessage" placeholder="Your requirements"></textarea></div>
-<button class="btn" type="submit">Send on WhatsApp</button>
-</form>
+<!-- Enquiry popup -->
+<div class="modal" id="enquiryModal">
+ <div class="modal-box">
+  <button class="close" onclick="closeModal('enquiryModal')" aria-label="Close">×</button>
+  <div class="eyebrow">Let's Talk</div><h2>Send Me Enquiry</h2>
+  <form id="enquiryForm">
+   <div class="field"><label for="qname">Your Name</label><input id="qname" required maxlength="70" placeholder="Enter your name"></div>
+   <div class="field"><label for="qphone">Phone Number</label><input id="qphone" required inputmode="numeric" maxlength="10" placeholder="10 digit mobile number"></div>
+   <div class="field"><label for="qtype">Event Type</label><select id="qtype"><option>Wedding</option><option>Engagement</option><option>Birthday</option><option>Anniversary</option><option>Other Function</option></select></div>
+   <div class="field"><label for="qmessage">Message</label><textarea id="qmessage" rows="3" placeholder="Tell us about your event"></textarea></div>
+   <button class="btn" type="submit">Send on WhatsApp</button>
+  </form>
+ </div>
 </div>
+
+<!-- Admin popup -->
+<div class="modal" id="adminModal">
+ <div class="modal-box">
+  <button class="close" onclick="closeModal('adminModal')" aria-label="Close">×</button>
+  <div class="eyebrow">Website Management</div><h2>Admin Login</h2>
+  <form id="adminLoginForm">
+   <div class="field"><label for="adminPasswordInput">Admin Password</label><input id="adminPasswordInput" type="password" required placeholder="Enter admin password" autocomplete="current-password"></div>
+   <button class="btn" type="submit">Login</button>
+  </form>
+  <div class="status" id="adminStatus" role="status"></div>
+  <div class="admin-panel" id="adminPanel">
+   <h3>Gallery Management</h3>
+   <p>Choose photos to upload. They will be saved to your ImageKit gallery.</p>
+   <div class="field"><label for="galleryFiles">Select Photos</label><input id="galleryFiles" type="file" accept="image/*" multiple></div>
+   <button class="btn" id="uploadBtn" type="button" onclick="uploadPhotos()">Upload Photos</button>
+   <button class="btn light" type="button" onclick="adminLogout()">Logout</button>
+   <div class="status" id="uploadStatus" role="status"></div>
+   <div class="admin-gallery" id="adminGallery"></div>
+  </div>
+ </div>
 </div>
 
 <script>
 "use strict";
-document.getElementById("year").textContent=new Date().getFullYear();
 
-function openModal(id){document.getElementById(id).classList.add("show")}
-function closeModal(id){document.getElementById(id).classList.remove("show")}
-function outsideClose(e,id){if(e.target.id===id)closeModal(id)}
+const API_AUTH="/api/imagekit-auth";
+const API_GALLERY="/api/gallery";
+let adminPassword="";
 
-function sendWhatsApp(text){
-window.open("https://wa.me/918719040421?text="+encodeURIComponent(text),"_blank");
-}
-function sendQuickEnquiry(e){
-e.preventDefault();
-let n=document.getElementById("qname").value.trim();
-let p=document.getElementById("qphone").value.trim();
-if(!/^[0-9]{10}$/.test(p)){alert("Enter a valid 10 digit phone number.");return}
-let t=document.getElementById("qtype").value;
-let m=document.getElementById("qmessage").value.trim();
-sendWhatsApp("Hello Dayma Tent House!\nName: "+n+"\nPhone: "+p+"\nEvent: 
+const $=id=>document.getElementById(id);
+
+$("year").textContent=new Date().getFullYear();
+$("menuBtn").addEventListener("click",()=>$("mainNav").classList.toggle("open"));
+document.querySelectorAll("#mainNav a").forEach(a=>a.addEventListener("click",()=>$("mainNav").classList.remove("open")));
+
+fun
