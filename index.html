@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#57243f">
 <title>Dayma Tent House | Weddings & Celebrations</title>
-<meta name="description" content="Make every celebration memorable with Dayma Tent House in Shivpur, Madhya Pradesh. Wedding tents, decoration, lighting and event arrangements.">
+<meta name="description" content="Make every celebration memorable with Dayma Tent House in Shivpur, Madhya Pradesh.">
 
 <style>
 :root{--maroon:#57243f;--deep:#351629;--cream:#f7f1ef;--pink:#e7d5d9;--gold:#c6a66b;--ink:#2c2026;--muted:#75666d}
@@ -25,6 +25,22 @@ header{position:sticky;top:0;z-index:10;background:rgba(247,241,239,.96);backdro
 .btn:hover{background:var(--deep);transform:translateY(-1px)}
 .btn.light{background:var(--cream);color:var(--maroon)}
 .btn.outline{background:transparent;border:1px solid rgba(255,255,255,.7);color:white}
+
+/* Header buttons */
+.nav-actions{display:flex;align-items:center;gap:8px}
+.admin-login-btn{
+ padding:12px 15px;
+ border:1px solid var(--maroon);
+ border-radius:30px;
+ background:transparent;
+ color:var(--maroon);
+ font-size:13px;
+ font-weight:bold;
+ cursor:pointer;
+ white-space:nowrap;
+}
+.admin-login-btn:hover{background:var(--maroon);color:white}
+
 .hero{min-height:570px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(53,22,41,.98) 0%,rgba(87,36,63,.88) 43%,rgba(53,22,41,.12) 100%),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85') center/cover}
 .hero-content{max-width:560px;padding:85px 0}
 .eyebrow{letter-spacing:2.5px;text-transform:uppercase;font-size:11px;font-weight:bold;color:#e8c9d4}
@@ -77,21 +93,46 @@ form button{grid-column:1/-1;justify-self:start}
 footer{background:var(--deep);color:#f7edf1;padding:25px 0;font-size:12px}
 .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 
-/* Added options - original design preserved */
+/* Extra sections */
 .extra-section{background:#efe5e7}
 .extra-card{background:#fffaf8;border:1px solid #eadfe2;border-radius:16px;padding:25px;margin-bottom:18px}
 .extra-card h3{font:25px Georgia,serif;color:var(--maroon);margin:0 0 12px}
 .extra-card p{color:var(--muted)}
 .extra-buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .social-link{display:inline-block;padding:10px 15px;border:1px solid #e4d8dc;border-radius:25px;color:var(--maroon);font-weight:bold;font-size:13px;background:white}
-.payment-id{font-size:19px;font-weight:bold;color:var(--maroon);overflow-wrap:anywhere;margin:12px 0}
-.map-frame{width:100%;height:300px;border:0;border-radius:13px;margin-top:15px}
 .admin-panel{display:none;background:#fffaf8;border:1px solid #eadfe2;padding:22px;border-radius:14px;margin-top:20px}
 .admin-panel input{margin:10px 0}
 .admin-note{font-size:12px;color:var(--muted);margin-top:10px}
+
+/* Payment popup */
+.pay-area{text-align:center}
+.pay-logo{
+ width:65px;height:65px;border-radius:50%;
+ display:inline-grid;place-items:center;
+ background:var(--maroon);color:white;
+ font-size:29px;font-weight:bold;
+ border:3px solid var(--gold);
+ cursor:pointer;box-shadow:0 5px 15px #57243f30;
+}
+.pay-label{display:block;margin-top:8px;color:var(--maroon);font-size:13px;font-weight:bold}
+.payment-box{
+ display:none;max-width:420px;margin:22px auto 0;
+ background:#fffaf8;border:1px solid #eadfe2;
+ border-radius:16px;padding:24px;
+}
+.payment-box h3{font:25px Georgia,serif;color:var(--maroon);margin:0 0 12px}
+.payment-box input{text-align:center;font-size:20px;margin:10px 0}
+#qrCode{display:flex;justify-content:center;margin:18px auto;padding:12px;background:white;width:max-content;border:1px solid #eadfe2;border-radius:12px}
+#qrCode img{max-width:100%;height:auto}
+.qr-amount{font-weight:bold;color:var(--maroon);font-size:20px}
+.payment-message{font-size:12px;color:var(--muted)}
+.close-pay{background:transparent;color:var(--maroon);border:0;font-weight:bold;cursor:pointer;margin-top:12px}
+
 @media(max-width:760px){
 .links{display:none}
-.nav{height:68px}
+.nav{height:68px;gap:7px}
+.nav-actions{gap:5px}
+.nav-actions .btn,.admin-login-btn{padding:9px 8px;font-size:10px}
 .hero{min-height:520px;background-position:60% center}
 .hero-content{padding:65px 0}
 .intro,.contact-grid{grid-template-columns:1fr}
@@ -108,17 +149,30 @@ section{padding:58px 0}
 @media(max-width:420px){
 form{grid-template-columns:1fr}
 form textarea,form button{grid-column:1}
-.brand{font-size:19px}
+.brand{font-size:16px;gap:6px}
+.brand-mark{width:34px;height:34px;font-size:19px}
+.nav-actions .btn,.admin-login-btn{padding:8px 6px;font-size:9px}
 }
 </style>
 </head>
 
 <body>
-<header><div class="wrap nav">
+<header>
+<div class="wrap nav">
 <a class="brand" href="#home"><span class="brand-mark">✿</span><span>DAYMA<br>TENT HOUSE</span></a>
-<nav class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav class="links">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="nav-actions">
 <a class="btn" href="https://wa.me/918719040421" target="_blank" rel="noopener">WhatsApp Booking ↗</a>
-</div></header>
+<button class="admin-login-btn" type="button" onclick="adminLogin()">🔐 Admin Login</button>
+</div>
+</div>
+</header>
 
 <main>
 <section class="hero" id="home"><div class="wrap"><div class="hero-content">
@@ -143,7 +197,6 @@ form textarea,form button{grid-column:1}
 
 <section id="gallery"><div class="wrap">
 <div class="section-head"><div class="eyebrow dark">A little inspiration</div><h2>Celebration Gallery</h2><p>Explore the kind of beautiful moments and setups we love creating.</p></div>
-
 <div class="gallery" id="galleryGrid">
 <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85" alt="Wedding venue with floral décor"></div>
 <div class="gallery-item"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=700&q=85" alt="Elegant decorated table"></div>
@@ -179,63 +232,61 @@ form textarea,form button{grid-column:1}
 </div>
 </div></section>
 
-<!-- ADDED PAYMENT SECTION -->
-<section class="extra-section" id="payment"><div class="wrap">
-<div class="section-head"><div class="eyebrow dark">Easy payment</div><h2>UPI Payment</h2><p>Pay Dayma Tent House using your preferred UPI application.</p></div>
-<div class="extra-card">
-<h3>Dayma Tent House Payment Details</h3>
-<p>UPI ID</p>
-<div class="payment-id" id="upiId">6260192818-11@ybl</div>
-<div class="extra-buttons">
-<button class="btn" type="button" onclick="copyUPI()">Copy UPI ID</button>
-<a class="btn" href="upi://pay?pa=6260192818-11%40ybl&pn=DAYMA%20TENT%20HOUSE&cu=INR">Pay Now ↗</a>
+<!-- PAYMENT -->
+<section class="extra-section" id="payment">
+<div class="wrap pay-area">
+<button class="pay-logo" type="button" onclick="openPayment()" aria-label="Pay Now">₹</button>
+<span class="pay-label">Pay Now</span>
+<div class="payment-box" id="paymentBox">
+<h3>Enter Payment Amount</h3>
+<p>Dayma Tent House</p>
+<input type="number" id="payAmount" placeholder="Enter amount ₹" min="1" step="0.01">
+<button class="btn" type="button" onclick="generateQR()">Generate QR Code</button>
+<div id="qrResult" style="display:none">
+<p class="qr-amount" id="qrAmount"></p>
+<div id="qrCode"></div>
+<p class="payment-message">Scan this QR code with any UPI app to pay.</p>
+<button class="btn" type="button" onclick="sendPaymentWhatsApp()">Send Payment Screenshot on WhatsApp</button>
 </div>
-<p class="admin-note">Please verify the recipient name and amount in your UPI app before paying. This website does not verify payments automatically.</p>
+<br>
+<button class="close-pay" type="button" onclick="closePayment()">Close</button>
 </div>
-</div></section>
+</div>
+</section>
 
-<!-- ADDED SOCIAL MEDIA AND REVIEWS -->
+<!-- SOCIAL MEDIA -->
 <section id="social"><div class="wrap">
 <div class="section-head"><div class="eyebrow dark">Stay connected</div><h2>Follow & Connect With Us</h2><p>Connect with Dayma Tent House on social media or send us an email.</p></div>
-<div class="extra-card">
-<div class="extra-buttons">
+<div class="extra-card"><div class="extra-buttons">
 <a class="social-link" href="https://www.instagram.com/dayma_tenthouse?jplx=MWh5Njhtd203dGVidQ==" target="_blank" rel="noopener">Instagram ↗</a>
 <a class="social-link" href="https://www.facebook.com/share/1FykqyWedb/" target="_blank" rel="noopener">Facebook ↗</a>
 <a class="social-link" href="mailto:ayushdayma12@gmail.com">Gmail ✉</a>
 <a class="social-link" href="https://www.google.com/search?q=Dayma+Tent+House+Shivpur+Madhya+Pradesh" target="_blank" rel="noopener">Google Reviews ↗</a>
-</div>
-</div>
+</div></div>
 </div></section>
 
-<!-- ADDED MAP -->
-<section class="extra-section" id="location"><div class="wrap">
-<div class="section-head"><div class="eyebrow dark">Find us</div><h2>Our Location</h2><p>Main Market, Near Mangal Bhavan, Shivpur–Kartana Road, Shivpur, Madhya Pradesh 461223.</p>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Main+Market+Near+Mangal+Bhavan+Shivpur+Kartana+Road+Shivpur+Madhya+Pradesh+461223" target="_blank" rel="noopener">Open Google Maps ↗</a>
-</div>
-<iframe class="map-frame" loading="lazy" title="Dayma Tent House location map" src="https://maps.google.com/maps?q=Shivpur%20Madhya%20Pradesh%20461223&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
-</div></section>
-
-<!-- ADDED ADMIN GALLERY UPLOAD -->
+<!-- ADMIN GALLERY UPLOAD -->
 <section id="admin"><div class="wrap">
-<div class="section-head"><div class="eyebrow dark">Gallery management</div><h2>Admin Panel</h2><p>Open the admin panel to add photos or videos to the gallery preview.</p></div>
+<div class="section-head"><div class="eyebrow dark">Gallery management</div><h2>Admin Panel</h2><p>Login to add photos or videos to the gallery preview.</p></div>
 <div class="extra-card">
-<button class="btn" type="button" onclick="toggleAdmin()">🔐 Open Admin Panel</button>
 <div class="admin-panel" id="adminPanel">
 <h3>Upload Photos & Videos</h3>
 <p>Select one or more images/videos from your device.</p>
 <input type="file" id="mediaFiles" accept="image/*,video/*" multiple>
 <button class="btn" type="button" onclick="uploadMedia()">Add to Gallery</button>
-<p class="admin-note">Important: This standalone HTML page only previews selected media in the current browser session. To publish uploads for all website visitors, you need a secure admin login and online storage/backend.</p>
+<button class="btn" type="button" onclick="adminLogout()" style="margin-left:8px">Logout</button>
+<p class="admin-note">Uploads on this standalone page are previewed only in this browser. To publish them for all visitors, online storage and secure server-side login are required.</p>
 </div>
 </div>
 </div></section>
-
 </main>
 
 <footer><div class="wrap foot">
 <span>© <span id="year"></span> Dayma Tent House. All rights reserved.</span>
 <span>Made for celebrations · Shivpur, Madhya Pradesh</span>
 </div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
@@ -265,62 +316,67 @@ function showAllGallery(){
  document.getElementById('viewAllBtn').style.display='none';
 }
 
-function copyUPI(){
- const upi='6260192818-11@ybl';
- if(navigator.clipboard && window.isSecureContext){
-  navigator.clipboard.writeText(upi)
-   .then(()=>alert('UPI ID copied: '+upi))
-   .catch(()=>prompt('Copy UPI ID:',upi));
- }else{
-  prompt('Copy UPI ID:',upi);
- }
+/* PAYMENT FUNCTIONS */
+let paymentAmount=0;
+
+function openPayment(){
+ document.getElementById('paymentBox').style.display='block';
+ document.getElementById('paymentBox').scrollIntoView({behavior:'smooth',block:'center'});
 }
 
-function toggleAdmin(){
- const panel=document.getElementById('adminPanel');
- panel.style.display=panel.style.display==='block'?'none':'block';
+function closePayment(){
+ document.getElementById('paymentBox').style.display='none';
 }
 
-function uploadMedia(){
- const files=document.getElementById('mediaFiles').files;
- const gallery=document.getElementById('galleryGrid');
+function generateQR(){
+ const amount=Number(document.getElementById('payAmount').value);
 
- if(!files.length){
-  alert('Please select photos or videos first.');
+ if(!Number.isFinite(amount)||amount<=0){
+  alert('Please enter a valid payment amount.');
   return;
  }
 
- let added=0;
+ if(typeof QRCode==='undefined'){
+  alert('QR service is not loaded. Please check your internet connection and try again.');
+  return;
+ }
 
- Array.from(files).forEach(file=>{
-  if(!file.type.startsWith('image/') && !file.type.startsWith('video/'))return;
+ paymentAmount=amount;
 
-  const url=URL.createObjectURL(file);
-  const item=document.createElement('div');
-  item.className='gallery-item';
-  item.hidden=false;
+ const upiID='6260192818-11@ybl';
+ const businessName='DAYMA TENT HOUSE';
 
-  let media;
-  if(file.type.startsWith('video/')){
-   media=document.createElement('video');
-   media.controls=true;
-   media.playsInline=true;
-  }else{
-   media=document.createElement('img');
-   media.alt='Gallery upload';
-  }
+ const upiLink='upi://pay?pa='+encodeURIComponent(upiID)+
+ '&pn='+encodeURIComponent(businessName)+
+ '&am='+amount.toFixed(2)+
+ '&cu=INR';
 
-  media.src=url;
-  item.appendChild(media);
-  gallery.appendChild(item);
-  added++;
+ const qrBox=document.getElementById('qrCode');
+ qrBox.innerHTML='';
+
+ new QRCode(qrBox,{
+  text:upiLink,
+  width:220,
+  height:220,
+  correctLevel:QRCode.CorrectLevel.H
  });
 
- if(added){
-  document.getElementById('viewAllBtn').style.display='none';
-  alert(added+' file(s) added to this browser gallery preview.');
- }
+ document.getElementById('qrAmount').textContent='Amount: ₹'+amount.toFixed(2);
+ document.getElementById('qrResult').style.display='block';
 }
-</script>
-</body>
-</html>
+
+function sendPaymentWhatsApp(){
+ if(!paymentAmount){
+  alert('Please generate the payment QR first.');
+  return;
+ }
+
+ const message='Hello Dayma Tent House, I have made a payment of ₹'+
+ paymentAmount.toFixed(2)+
+ '. I am sending my payment screenshot.';
+
+ window.open('https://wa.me/918719040421?text='+encodeURIComponent(message),'_blank');
+}
+
+/* ADMIN LOGIN */
+function adminLogin(
