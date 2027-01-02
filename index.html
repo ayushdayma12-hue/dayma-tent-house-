@@ -1,310 +1,36 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#57243f">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#57243f">
 <meta name="description" content="Dayma Tent House - Weddings, decoration, lighting and celebrations in Shivpur, Madhya Pradesh.">
 <title>Dayma Tent House | Weddings & Celebrations</title>
 <style>
-:root{--m:#57243f;--d:#351629;--c:#f7f1ef;--g:#c6a66b;--ink:#2c2026}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--c);color:var(--ink);font-family:Arial,sans-serif}
-button,input,textarea,select{font:inherit}
-button,a{cursor:pointer}
-a{text-decoration:none;color:inherit}
-header{position:sticky;top:0;z-index:100;background:white;display:flex;align-items:center;justify-content:space-between;padding:13px 5%;box-shadow:0 3px 15px #0001;gap:12px}
-.logo{font-family:Georgia,serif;font-size:21px;font-weight:bold;color:var(--m)}
-.logo span{color:var(--g)}
-nav{display:flex;align-items:center;gap:17px}
-nav a{font-size:13px;font-weight:bold}
-.admin-btn,.btn{border:0;background:var(--m);color:white;padding:12px 19px;border-radius:30px;font-weight:bold;display:inline-block}
-.admin-btn{background:var(--d);white-space:nowrap}
-.hero{min-height:590px;background:linear-gradient(#24101b99,#24101b77),url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=85') center/cover;display:grid;place-items:center;text-align:center;color:white;padding:30px}
-.hero h1{font: bold clamp(38px,7vw,70px) Georgia;margin:0 0 15px}
-.hero p{font-size:18px;line-height:1.7}
-section{padding:65px 7%;scroll-margin-top:75px}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{font:36px Georgia;color:var(--m);margin:0 0 10px}
-.heading p{color:#75666d}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.about img{width:100%;height:350px;object-fit:cover;border-radius:15px}
-.about h2{font:36px Georgia;color:var(--m)}
-.about p{line-height:1.9;color:#65565e}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:white;padding:25px;border-radius:15px;box-shadow:0 5px 20px #0000000b}
-.card h3{color:var(--m);font:24px Georgia}
-.card p{line-height:1.7;color:#75666d}
-.offer{background:var(--m);color:white;text-align:center;border-radius:20px;padding:35px}
-.offer h2{font:32px Georgia}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.gallery img,.gallery video{width:100%;height:230px;object-fit:cover;border-radius:12px;background:#ddd}
-.empty{grid-column:1/-1;text-align:center;padding:35px;background:white;border-radius:12px;color:#75666d}
-.paybox{max-width:500px;margin:auto;background:white;padding:25px;border-radius:16px}
-input,textarea,select{width:100%;padding:13px;border:1px solid #ddd;border-radius:9px;margin:8px 0;background:white}
-footer{background:var(--d);color:white;text-align:center;padding:35px 15px;line-height:2}
-footer a{color:#f3d9aa}
-.float-enquiry{position:fixed;bottom:20px;right:18px;z-index:80;background:#168b51;color:white;padding:16px 20px;border-radius:50px;box-shadow:0 5px 20px #0003;font-weight:bold}
-.modal{display:none;position:fixed;inset:0;background:#000a;z-index:200;align-items:center;justify-content:center;padding:15px}
-.modal-box{background:white;width:100%;max-width:430px;padding:25px;border-radius:17px;max-height:90vh;overflow:auto}
-.modal-box h2{font:30px Georgia;color:var(--m)}
-.close{float:right;border:0;background:#eee;border-radius:50%;padding:8px 12px}
-#adminPanel{display:none}
-.small{font-size:12px;color:#75666d}
-@media(max-width:760px){
- header{flex-wrap:wrap;padding:12px 4%}
- .logo{font-size:18px}
- nav{order:3;width:100%;overflow-x:auto;padding:8px 0;gap:16px}
- nav a{white-space:nowrap}
- .admin-btn{font-size:12px;padding:10px}
- .hero{min-height:490px}
- section{padding:48px 5%}
- .about{grid-template-columns:1fr}
- .cards{grid-template-columns:1fr}
- .gallery{grid-template-columns:repeat(2,1fr);gap:9px}
- .gallery img,.gallery video{height:160px}
- .heading h2{font-size:30px}
-}
-</style>
-</head>
-<body>
-
-<header>
- <a class="logo" href="#home">✿ DAYMA <span>TENT HOUSE</span></a>
- <button class="admin-btn" onclick="openAdmin()">Admin Login</button>
- <nav>
-  <a href="#home">Home</a>
-  <a href="#about">About</a>
-  <a href="#services">Services</a>
-  <a href="#gallery">Gallery</a>
-  <a href="#offers">Offers</a>
-  <a href="#payment">Pay Now</a>
-  <a href="#contact">Contact</a>
- </nav>
-</header>
-
+:root{--m:#57243f;--d:#351629;--c:#f7f1ef;--g:#c6a66b;--ink:#2c2026;--soft:#fffaf7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--c);color:var(--ink);font-family:Arial,sans-serif}button,input,textarea,select{font:inherit}button,a{cursor:pointer}a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:100;background:#fffF;backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:space-between;padding:13px 5%;box-shadow:0 3px 18px #35162912;gap:12px;border-bottom:1px solid #57243f12}
+.logo{font-family:Georgia,serif;font-size:21px;font-weight:bold;color:var(--m)}.logo span{color:var(--g)}nav{display:flex;align-items:center;gap:17px}nav a{font-size:13px;font-weight:bold;transition:.2s}nav a:hover{color:#b1843e}
+.admin-btn,.btn{border:0;background:var(--m);color:white;padding:12px 19px;border-radius:30px;font-weight:bold;display:inline-block;transition:transform .2s,box-shadow .2s}.admin-btn{background:var(--d);white-space:nowrap}.btn:hover,.admin-btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px #57243f33}
+.hero{min-height:590px;background:linear-gradient(120deg,#24101bdc,#24101b77),url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1800&q=85') center/cover;display:grid;place-items:center;text-align:center;color:white;padding:30px}.hero h1{font:bold clamp(38px,7vw,70px) Georgia;margin:0 0 15px;text-shadow:0 3px 20px #0005}.hero p{font-size:18px;line-height:1.7}.hero .btn{margin:5px}
+section{padding:65px 7%;scroll-margin-top:75px}.heading{text-align:center;margin-bottom:35px}.heading h2{font:36px Georgia;color:var(--m);margin:0 0 10px}.heading p{color:#75666d}.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about img{width:100%;height:350px;object-fit:cover;border-radius:20px;box-shadow:0 15px 35px #35162920}.about h2{font:36px Georgia;color:var(--m)}.about p{line-height:1.9;color:#65565e}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;padding:25px;border-radius:18px;box-shadow:0 7px 25px #0000000b;border:1px solid #57243f0b;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px #35162917}.card h3{color:var(--m);font:24px Georgia}.card p{line-height:1.7;color:#75666d}.offer{background:linear-gradient(135deg,var(--m),#793d5d);color:white;text-align:center;border-radius:24px;padding:38px;box-shadow:0 14px 30px #57243f24}.offer h2{font:32px Georgia}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gallery img,.gallery video{width:100%;height:230px;object-fit:cover;border-radius:14px;background:#ddd}.empty{grid-column:1/-1;text-align:center;padding:35px;background:white;border-radius:12px;color:#75666d}
+.paybox{max-width:500px;margin:auto;background:white;padding:28px;border-radius:22px;box-shadow:0 12px 35px #35162912;text-align:center}.pay-mark{width:66px;height:66px;border-radius:20px;margin:0 auto 12px;display:grid;place-items:center;background:#f1e7ed;color:var(--m);font-size:30px}.paybox h3{font:25px Georgia;color:var(--m);margin:8px}.paybox p{color:#75666d;line-height:1.6}.paybox .btn{width:100%;margin-top:8px}
+input,textarea,select{width:100%;padding:13px;border:1px solid #ddd;border-radius:10px;margin:8px 0;background:white}input:focus,textarea:focus,select:focus{outline:2px solid #c6a66b55;border-color:var(--g)}footer{background:var(--d);color:white;text-align:center;padding:35px 15px;line-height:2}footer a{color:#f3d9aa}.float-enquiry{position:fixed;bottom:20px;right:18px;z-index:80;background:#168b51;color:white;padding:16px 20px;border-radius:50px;box-shadow:0 5px 20px #0003;font-weight:bold}
+.modal{display:none;position:fixed;inset:0;background:#160b12bb;backdrop-filter:blur(5px);z-index:200;align-items:center;justify-content:center;padding:15px}.modal-box{background:white;width:100%;max-width:460px;padding:25px;border-radius:22px;max-height:92vh;overflow:auto;box-shadow:0 20px 60px #0004}.modal-box h2{font:30px Georgia;color:var(--m)}.close{float:right;border:0;background:#f1edf0;border-radius:50%;padding:8px 12px}.small{font-size:12px;color:#75666d}.upi-id{background:#f7f1ef;padding:12px;border-radius:10px;color:var(--m);font-weight:bold;display:flex;justify-content:space-between;align-items:center;gap:8px}.qr{display:block;width:min(100%,300px);height:auto;margin:15px auto;border-radius:12px;border:1px solid #eee}.pay-apps{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:14px 0}.pay-apps button{border:1px solid #eadfe5;background:#fffafc;color:var(--m);border-radius:12px;padding:12px 8px;font-weight:bold}.pay-apps button:hover{background:#f5eaf0}.qr-caption{text-align:center;color:#75666d;font-size:13px}.divider{display:flex;align-items:center;gap:10px;color:#998b92;font-size:12px;margin:15px 0}.divider:before,.divider:after{content:'';height:1px;background:#eee;flex:1}#adminPanel{display:none}
+@media(max-width:760px){header{flex-wrap:wrap;padding:12px 4%}.logo{font-size:18px}nav{order:3;width:100%;overflow-x:auto;padding:8px 0;gap:16px}nav a{white-space:nowrap}.admin-btn{font-size:12px;padding:10px}.hero{min-height:490px}section{padding:48px 5%}.about{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr);gap:9px}.gallery img,.gallery video{height:160px}.heading h2{font-size:30px}}
+</style></head><body>
+<header><a class="logo" href="#home">✿ DAYMA <span>TENT HOUSE</span></a><button class="admin-btn" onclick="openAdmin()">Admin Login</button><nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#offers">Offers</a><a href="#payment">Pay Now</a><a href="#contact">Contact</a></nav></header>
 <main>
-<section class="hero" id="home">
- <div>
-  <p>WELCOME TO DAYMA TENT HOUSE</p>
-  <h1>Make Every Celebration Special</h1>
-  <p>Beautiful Weddings • Elegant Decorations • Memorable Moments</p>
-  <a class="btn" href="#contact">Contact Us</a>
-  <a class="btn" href="#gallery" style="background:var(--g);color:#28151f">View Gallery</a>
- </div>
-</section>
-
-<section id="about">
- <div class="about">
-  <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85" alt="Wedding decoration">
-  <div>
-   <h2>About Dayma Tent House</h2>
-   <p>We make your special occasions beautiful and memorable. From wedding decorations to lighting and complete event arrangements, we bring elegance and joy to every celebration.</p>
-   <p>Our aim is to make your dream celebration come true with beautiful arrangements and dedicated service.</p>
-   <a class="btn" href="#contact">Get In Touch</a>
-  </div>
- </div>
-</section>
-
-<section>
- <div class="heading">
-  <h2>Our Thoughts</h2>
-  <p>Every celebration deserves something beautiful.</p>
- </div>
- <div class="offer">
-  <h2>Your Happiness, Our Decoration</h2>
-  <p>We believe every occasion deserves unforgettable memories.</p>
- </div>
-</section>
-
-<section id="services">
- <div class="heading"><h2>Our Services</h2><p>Everything you need for your special day.</p></div>
- <div class="cards">
-  <div class="card"><h3>Wedding Decoration</h3><p>Beautiful wedding stages and elegant decoration arrangements.</p></div>
-  <div class="card"><h3>Tent & Lighting</h3><p>Attractive tents, lighting and complete event arrangements.</p></div>
-  <div class="card"><h3>Event Management</h3><p>Thoughtful arrangements for celebrations and special occasions.</p></div>
- </div>
-</section>
-
-<section>
- <div class="heading"><h2>Why Choose Us</h2><p>Making your special moments memorable.</p></div>
- <div class="cards">
-  <div class="card"><h3>Beautiful Designs</h3><p>Attractive and elegant decoration ideas.</p></div>
-  <div class="card"><h3>Dedicated Service</h3><p>Careful arrangements for your occasions.</p></div>
-  <div class="card"><h3>Memorable Moments</h3><p>We help make your celebrations special.</p></div>
- </div>
-</section>
-
-<section id="gallery">
- <div class="heading"><h2>Photo Gallery</h2><p>Explore our wedding and event moments.</p></div>
- <div class="gallery" id="galleryGrid">
-  <div class="empty">Our gallery photos will appear here.</div>
- </div>
-</section>
-
-<section id="offers">
- <div class="offer">
-  <h2>Special Offers</h2>
-  <p>Planning a celebration? Contact us to discuss available offers.</p>
-  <button class="btn" onclick="openEnquiry()" style="background:var(--g);color:#28151f">Send Me Enquiry</button>
- </div>
-</section>
-
-<section id="payment">
- <div class="heading"><h2>Online Payment</h2><p>Make your payment using UPI.</p></div>
- <div class="paybox">
-  <label>Enter Amount (₹)</label>
-  <input type="number" id="amount" placeholder="Enter amount" min="1">
-  <label>Select UPI ID</label>
-  <select id="upi">
-   <option value="6260192818-11@ybl">6260192818-11@ybl</option>
-   <option value="9893418995@ptaxis">9893418995@ptaxis</option>
-  </select>
-  <button class="btn" style="width:100%" onclick="payNow()">Pay Now</button>
-  <p class="small">Please verify the payment details before completing your payment.</p>
- </div>
-</section>
-
-<section id="contact">
- <div class="heading"><h2>Contact Us</h2><p>Let's plan your celebration together.</p></div>
- <div class="cards">
-  <div class="card"><h3>Call Us</h3><p><a href="tel:8719040421">87190 40421</a><br><a href="tel:7879287522">78792 87522</a></p></div>
-  <div class="card"><h3>Visit Us</h3><p>Main Market, Near Mangal Bhavan, Shivpur–Kartana Road, Shivpur, Madhya Pradesh 461223</p><a class="btn" href="https://maps.app.goo.gl/a6oWA3Gjowkj4s1V8" target="_blank">Get Directions</a></div>
-  <div class="card"><h3>Email Us</h3><p><a href="mailto:ayushdayma12@gmail.com">ayushdayma12@gmail.com</a></p></div>
- </div>
- <div class="heading" style="margin-top:30px">
-  <a class="btn" href="https://www.instagram.com/dayma_tenthouse?jplx=MWh5Njhtd203dGVidQ==" target="_blank">Instagram</a>
-  <a class="btn" href="https://www.facebook.com/share/1FykqyWedb/" target="_blank">Facebook</a>
- </div>
-</section>
-
-<section>
- <div class="heading">
-  <h2>Customer Reviews</h2>
-  <p style="color:var(--g);font-size:27px">★★★★★</p>
-  <p>Thank you for choosing Dayma Tent House!</p>
- </div>
-</section>
+<section class="hero" id="home"><div><p>WELCOME TO DAYMA TENT HOUSE</p><h1>Make Every Celebration Special</h1><p>Beautiful Weddings • Elegant Decorations • Memorable Moments</p><a class="btn" href="#contact">Contact Us</a><a class="btn" href="#gallery" style="background:var(--g);color:#28151f">View Gallery</a></div></section>
+<section id="about"><div class="about"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85" alt="Wedding decoration"><div><h2>About Dayma Tent House</h2><p>We make your special occasions beautiful and memorable. From wedding decorations to lighting and complete event arrangements, we bring elegance and joy to every celebration.</p><p>Our aim is to make your dream celebration come true with beautiful arrangements and dedicated service.</p><a class="btn" href="#contact">Get In Touch</a></div></div></section>
+<section><div class="heading"><h2>Our Thoughts</h2><p>Every celebration deserves something beautiful.</p></div><div class="offer"><h2>Your Happiness, Our Decoration</h2><p>We believe every occasion deserves unforgettable memories.</p></div></section>
+<section id="services"><div class="heading"><h2>Our Services</h2><p>Everything you need for your special day.</p></div><div class="cards"><div class="card"><h3>Wedding Decoration</h3><p>Beautiful wedding stages and elegant decoration arrangements.</p></div><div class="card"><h3>Tent & Lighting</h3><p>Attractive tents, lighting and complete event arrangements.</p></div><div class="card"><h3>Event Management</h3><p>Thoughtful arrangements for celebrations and special occasions.</p></div></div></section>
+<section><div class="heading"><h2>Why Choose Us</h2><p>Making your special moments memorable.</p></div><div class="cards"><div class="card"><h3>Beautiful Designs</h3><p>Attractive and elegant decoration ideas.</p></div><div class="card"><h3>Dedicated Service</h3><p>Careful arrangements for your occasions.</p></div><div class="card"><h3>Memorable Moments</h3><p>We help make your celebrations special.</p></div></div></section>
+<section id="gallery"><div class="heading"><h2>Photo Gallery</h2><p>Explore our wedding and event moments.</p></div><div class="gallery" id="galleryGrid"><div class="empty">Our gallery photos will appear here.</div></div></section>
+<section id="offers"><div class="offer"><h2>Special Offers</h2><p>Planning a celebration? Contact us to discuss available offers.</p><button class="btn" onclick="openEnquiry()" style="background:var(--g);color:#28151f">Send Me Enquiry</button></div></section>
+<section id="payment"><div class="heading"><h2>Online Payment</h2><p>Quick and easy UPI payment.</p></div><div class="paybox"><div class="pay-mark">₹</div><h3>Pay Dayma Tent House</h3><p>Choose your amount and pay securely using your preferred UPI app or scan our QR code.</p><button class="btn" onclick="openPayment()">💳 &nbsp; Open Payment Options</button></div></section>
+<section id="contact"><div class="heading"><h2>Contact Us</h2><p>Let's plan your celebration together.</p></div><div class="cards"><div class="card"><h3>Call Us</h3><p><a href="tel:8719040421">87190 40421</a><br><a href="tel:7879287522">78792 87522</a></p></div><div class="card"><h3>Visit Us</h3><p>Main Market, Near Mangal Bhavan, Shivpur–Kartana Road, Shivpur, Madhya Pradesh 461223</p><a class="btn" href="https://maps.app.goo.gl/a6oWA3Gjowkj4s1V8" target="_blank" rel="noopener">Get Directions</a></div><div class="card"><h3>Email Us</h3><p><a href="mailto:ayushdayma12@gmail.com">ayushdayma12@gmail.com</a></p></div></div><div class="heading" style="margin-top:30px"><a class="btn" href="https://www.instagram.com/dayma_tenthouse?jplx=MWh5Njhtd203dGVidQ==" target="_blank" rel="noopener">Instagram</a> <a class="btn" href="https://www.facebook.com/share/1FykqyWedb/" target="_blank" rel="noopener">Facebook</a></div></section>
 </main>
-
-<footer>
- <h2 style="font-family:Georgia">DAYMA TENT HOUSE</h2>
- Weddings & Celebrations<br>
- Shivpur, Madhya Pradesh<br>
- <a href="tel:8719040421">87190 40421</a> |
- <a href="mailto:ayushdayma12@gmail.com">Email Us</a><br>
- © 2027 Dayma Tent House. All Rights Reserved.
-</footer>
-
+<footer><h2 style="font-family:Georgia">DAYMA TENT HOUSE</h2>Weddings & Celebrations<br>Shivpur, Madhya Pradesh<br><a href="tel:8719040421">87190 40421</a> | <a href="mailto:ayushdayma12@gmail.com">Email Us</a><br>© 2027 Dayma Tent House. All Rights Reserved.</footer>
 <a class="float-enquiry" href="https://wa.me/918719040421?text=Hello%20Dayma%20Tent%20House%2C%20I%20want%20to%20make%20an%20enquiry.">WhatsApp</a>
-
-<!-- ENQUIRY MODAL -->
-<div class="modal" id="enquiryModal">
- <div class="modal-box">
-  <button class="close" onclick="closeModal('enquiryModal')">✕</button>
-  <h2>Send Me Enquiry</h2>
-  <input id="enName" placeholder="Your Name">
-  <input id="enPhone" placeholder="Mobile Number">
-  <select id="enService">
-   <option>Wedding Decoration</option>
-   <option>Tent & Lighting</option>
-   <option>Event Arrangement</option>
-   <option>Other</option>
-  </select>
-  <textarea id="enMessage" placeholder="Your Message"></textarea>
-  <button class="btn" style="width:100%" onclick="sendEnquiry()">Send Enquiry on WhatsApp</button>
- </div>
-</div>
-
-<!-- ADMIN MODAL -->
-<div class="modal" id="adminModal">
- <div class="modal-box">
-  <button class="close" onclick="closeModal('adminModal')">✕</button>
-  <div id="loginArea">
-   <h2>Admin Login</h2>
-   <input type="password" id="adminPass" placeholder="Enter Admin Password">
-   <button class="btn" style="width:100%" onclick="adminLogin()">Login</button>
-   <p class="small">Demo HTML-only login. Do not use for sensitive access.</p>
-  </div>
-  <div id="adminPanel">
-   <h2>Admin Panel</h2>
-   <p>Upload gallery photos and videos.</p>
-   <input type="file" id="mediaFiles" accept="image/*,video/*" multiple>
-   <button class="btn" style="width:100%" onclick="previewUploads()">Add to Gallery Preview</button>
-   <p id="uploadStatus"></p>
-   <button class="btn" style="width:100%;background:#777" onclick="adminLogout()">Logout</button>
-  </div>
- </div>
-</div>
-
-<script>
-// Demo-only password. This is visible in page source.
-// Replace with a secure server-side login for a live admin system.
-const DEMO_ADMIN_PASSWORD = "Dayma@123";
-
-function openAdmin(){
- document.getElementById('adminModal').style.display='flex';
-}
-function openEnquiry(){
- document.getElementById('enquiryModal').style.display='flex';
-}
-function closeModal(id){
- document.getElementById(id).style.display='none';
-}
-function adminLogin(){
- const p=document.getElementById('adminPass').value;
- if(p===DEMO_ADMIN_PASSWORD){
-  document.getElementById('loginArea').style.display='none';
-  document.getElementById('adminPanel').style.display='block';
- }else{
-  alert('Incorrect password. Please try again.');
- }
-}
-function adminLogout(){
- document.getElementById('loginArea').style.display='block';
- document.getElementById('adminPanel').style.display='none';
- document.getElementById('adminPass').value='';
- closeModal('adminModal');
-}
-function previewUploads(){
- const files=[...document.getElementById('mediaFiles').files];
- const grid=document.getElementById('galleryGrid');
- const status=document.getElementById('uploadStatus');
- if(!files.length){status.textContent='Please select photos or videos.';return}
- files.forEach(file=>{
-  const url=URL.createObjectURL(file);
-  let media;
-  if(file.type.startsWith('video/')){
-   media=document.createElement('video');
-   media.controls=true;
-  }else if(file.type.startsWith('image/')){
-   media=document.createElement('img');
-   media.alt=file.name;
-  }else{return}
-  media.src=url;
-  grid.appendChild(media);
- });
- status.textContent=files.length+' file(s) added to this browser preview.';
- document.getElementById('mediaFiles').value='';
-}
-function sendEnquiry(){
- const name=document.getElementById('enName').value.trim();
- const phone=document.getElementById('enPhone').value.trim();
- const service=document.getElementById('enService').value;
- const msg=document.getElementById('enMessage').value.trim();
- if(!name||!phone){alert('Please enter your name and mobile number.');return}
- const text=`Hello Dayma Tent House!%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}%0AMessage: ${encodeURIComponent(msg)}`;
- window.open('https://wa.me/918719040421?text='+text,'_blank');
-}
-function payNow(){
- const amount=document.getElementById('amount').value;
- const upi=document.getElementById('upi').value;
- if(!amount||Number(amount)<=0){alert('Please enter a valid amount.');return}
- const link=`upi://pay?pa=${encodeURIComponent(upi)}&pn=Dayma%20Tent%20House&am=${encodeURIComponent(amount)}&cu=INR`;
- window.location.href=link;
-}
-</script>
-</body>
-</html>
+<div class="modal" id="paymentModal" onclick="backdropClose(event,'paymentModal')"><div class="modal-box"><button class="close" onclick="closeModal('paymentModal')">✕</button><h2>Make a Payment</h2><p class="small">Enter any amount you want to pay.</p><label for="amount">Amount (₹)</label><input type="number" id="amount" min="1" step="0.01" inputmode="decimal" placeholder="Enter amount"><button class="btn" style="width:100%" onclick="payWithUPI()">Continue to UPI App</button><div class="divider">OR SCAN QR CODE</div><img class="qr" src="data:image/png;base64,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AAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgmAAAAAAAAAACAZQgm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9NNPPzl8bd26ddWvXz898MADatq0qdP3KSgo0KZNm7RgwQKtWLFCubm5DmubN2+uvn376v7771fdunVd/hncUZafCQAAAICyU/a3aaLc8VYoQesm/1H4WZgqDCeKo62TcyYX52rVqqXY2Fh16tTJ6ALlqlWr3NpDXFycqlSpYlS7adMmt9YuZHoRsmXLlkYX6fzduXPnNHPmTMXFxemhhx7SrFmzjC5ES9KRI0f00UcfadiwYWrbtq3++c9/6tSpUz7fc0ZGhh599FH16dNH//73v52GEpK0fft2jRs3Th07dtTHH38sm83m8z0GgoiICD344INGtQcOHNDOnTvdfg+bzaYNGzbo97//ve6880699NJLWrVqldFA7fz8fK1fv17PP/+8OnTooKeeesoobAgODlZiYqLR/nbu3Gn89+Fq27dvNwolJKlXr14uay5cuKCPP/5YPXv2VL9+/TRt2jSjC+C6HCgsWrRIjzzyiNq1a+fz1lunT/+31eKpU6c0fvx4xcXFacqUKU5DCUk6evSoZsyYoTvvvFMTJ07UhQsX7NYlJycrMTFRQ4cO1YIFC5yGEpK0d+9evfbaa+rUqZOmT5+ugoICD/90/1WePhMAAAAA3kcwAbd4M5RgwLV/yck6r12bU42DIsIJ9+Tm5hq1cRowYIAqV66s6667TvHx8S7r586d69ZF4qioKPXr18+odtmyZcYXBgulpaUpJSXFqDYxMVFBQUFure9vUlJSlJCQoPHjxystLa1Ua2VlZenll19WfHy824GTO7Zs2aI+ffpo/vz5br82MzNTTz/9tF588UWHFzxRlDunjjZs2ODW2ocOHdKYMWP0u9/9TqtXr/Zgd0V98skn6tGjh95//32XF567d+9uvO7WrVvd3ovJySlJCg8PV8eOHZ3WbNu2TQkJCXr66ae1a9cut/dytbNnz+q1115Tr169tHHjxlKt5UhmZqYk6dtvv1W/fv00c+ZMj9Z54403NGLEiCIhlc1m08yZM9W3b19t27bN7TVzc3P1t7/9TU899ZRycnI82pfK4WcCAAAAwPsIJuAWb4QSB787Sijhx9z5fAgnzG3evFknTpxwWXf1xb6ePXu6rN+xY4fbF3VM51IcO3ZM3333nVtrm97tKkndunVza21/s2LFCg0cOFA7duzw6rpHjhzRQw89pGnTpunSpUteXXvNmjUaOnSojh41PyFlz8yZMzVx4kSv7SuQNWnSRJ07dzaqXb9+vfG6GzduVM+ePbVw4cJS7K6kvLw8Pf/88/rLX/7iNJi8+eab1apVK6M1161b59YeCgoKtGzZMqPaQYMGOZyTYbPZNH36dA0YMEDJyclu7cGVQ4cO6f7779fs2bO9uq4un5jYtm2b7rvvPpcnJFxZuXKlJk6cKJvNJpvNptdee03jx48v9R7nzZunv/zlL26fniqvnwkAAAAA7yOYgLEpI0reXetJKEHrJv/nzokWZ+HEvuTDPthd+bRkyRKXNZGRkbrjjjuu/P7OO+80WnvFihVu7aVjx46KiIgwqv3qq6/cWtv0AmS7du104403urW2P1m9erVGjhzp9okSd0yaNElvvvmm19ZbvXq1Ro8erby8PK+s984777h9wbmiatfO7L+TKSkpRdr4OLJu3To9+OCDV+6s94VZs2bp1Vdfdfh8UFCQEhISjNZauXKly3ZhV9u9e7fS09ONap0FuJMnT9bf/vY34/f1xJNPPqnly5d7dc05c+Zo+PDhys7O9sp6H3zwgVatWqVPPvnEaBi7qU8++cT
