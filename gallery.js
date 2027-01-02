@@ -1,19 +1,24 @@
+
 export default async function handler(req, res) {
   if (req.method !== "GET") {
-    return res.status(405).json({ error: "Method not allowed" });
+    return res.status(405).json({
+      error: "Method not allowed"
+    });
   }
 
   const key = process.env.IMAGEKIT_PRIVATE_KEY;
 
   if (!key) {
-    return res.status(500).json({ error: "ImageKit key missing" });
+    return res.status(500).json({
+      error: "ImageKit key missing"
+    });
   }
 
   try {
     const auth = Buffer.from(key + ":").toString("base64");
 
     const response = await fetch(
-      "https://api.imagekit.io/v1/files?path=/&limit=100",
+      "https://api.imagekit.io/v1/files?path=%2Fdayma-gallery&limit=100",
       {
         headers: {
           Authorization: "Basic " + auth
@@ -22,20 +27,37 @@ export default async function handler(req, res) {
     );
 
     if (!response.ok) {
-      return res.status(500).json({ error: "ImageKit error" });
+      const error = await response.text();
+      console.error("ImageKit error:", error);
+
+      return res.status(500).json({
+        error: "ImageKit gallery error"
+      });
     }
 
     const files = await response.json();
 
-    return res.status(200).json({
-      files: files
-        .filter(file => file.fileType === "image")
-        .map(file => ({
-          fileId: file.fileId,
-          url: file.url
-        }))
-    });
+    const items = files
+      .filter(file => file.fileType === "image" ||
+        file.mime?.startsWith("video/") ||
+        /\.(mp4|webm|mov|m4v)$/i.test(file.name || ""))
+      .map(file => ({
+        fileId: file.fileId,
+        name: file.name,
+        url: file.url,
+        type: file.mime?.startsWith("video/") ||
+          /\.(mp4|webm|mov|m4v)$/i.test(file.name || "")
+          ? "video"
+          : "image"
+      }));
+
+    return res.status(200).json({ items });
+
   } catch (error) {
-    return res.status(500).json({ error: "Gallery load failed" });
+    console.error(error);
+
+    return res.status(500).json({
+      error: "Gallery load failed"
+    });
   }
 }
